@@ -134,6 +134,21 @@ article .caption {
   margin-top: 0.5rem;
 }
 
+/* Primary-button hover: the theme puts white/neutral text on primary-500
+   (CTA, share, sponsor, email buttons, button shortcode) — 2.49:1.
+   Darken the hover step to primary-700 (7.58:1), which also keeps visible
+   feedback against the primary-600 rest state. */
+.hover\:bg-primary-500:hover,
+.hover\:\!bg-primary-500:hover {
+  background-color: rgb(var(--color-primary-700)) !important;
+}
+
+/* Dark-mode lead paragraphs: the theme's invert-lead (neutral-500) is only
+   3.65:1 on the dark canvas; neutral-400 measures 6.9:1. */
+.dark .prose {
+  --tw-prose-lead: rgb(var(--color-neutral-400));
+}
+
 /* Tame KaTeX so it does not feel oversized inline */
 .katex {
   font-size: 1.05em;
@@ -181,7 +196,7 @@ button.copy-button:hover,
 .signoff__name {
   margin: 0 0 0.15rem 0;
   font-weight: 700;
-  color: rgb(var(--color-primary-500));
+  color: rgb(var(--color-primary-600));
   letter-spacing: -0.01em;
 }
 .signoff__role {
@@ -201,13 +216,19 @@ button.copy-button:hover,
   transition: color 0.2s ease;
 }
 .signoff__links a:hover {
-  color: rgb(var(--color-primary-400));
+  color: rgb(var(--color-primary-800));
 }
 .dark .signoff__role {
   color: rgb(var(--color-neutral-300));
 }
+.dark .signoff__name {
+  color: rgb(var(--color-primary-500));
+}
 .dark .signoff__links a {
   color: rgb(var(--color-primary-300));
+}
+.dark .signoff__links a:hover {
+  color: rgb(var(--color-primary-400));
 }
 
 /* Drop cap on opt-in posts (frontmatter: dropcap: true) */
@@ -218,8 +239,12 @@ article.dropcap > p:first-of-type::first-letter {
   line-height: 0.85;
   font-weight: 800;
   margin: 0.1em 0.12em 0 0;
-  color: rgb(var(--color-primary-500));
+  color: rgb(var(--color-primary-600));
   font-feature-settings: "ss01";
+}
+.dark .dropcap article > p:first-of-type::first-letter,
+.dark article.dropcap > p:first-of-type::first-letter {
+  color: rgb(var(--color-primary-500));
 }
 
 /* Anchor link icons in accent color on hover */

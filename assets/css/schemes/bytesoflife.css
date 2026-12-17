@@ -1,4 +1,8 @@
-/* Bytes of Life scheme — teal primary + fuchsia secondary on warm-gray neutrals */
+/* Bytes of Life scheme — teal primary + fuchsia secondary on warm-gray neutrals.
+   Shades 50–500 match the brand assets (wordmark accent #14B8A6, hero art
+   teal-400/fuchsia-400). Shades 600–900 are deepened one step so text-scale
+   uses (prose links, buttons) meet WCAG AA on white: teal-600 measured 3.75:1,
+   the replacement #0F766E measures 5.47:1. */
 :root {
   --color-neutral: 255, 255, 255;
   /* Stone (warm gray) */
@@ -19,10 +23,10 @@
   --color-primary-300: 94, 234, 212;
   --color-primary-400: 45, 212, 191;
   --color-primary-500: 20, 184, 166;
-  --color-primary-600: 13, 148, 136;
-  --color-primary-700: 15, 118, 110;
-  --color-primary-800: 17, 94, 89;
-  --color-primary-900: 19, 78, 74;
+  --color-primary-600: 15, 118, 110;
+  --color-primary-700: 17, 94, 89;
+  --color-primary-800: 19, 78, 74;
+  --color-primary-900: 4, 47, 46;
   /* Fuchsia */
   --color-secondary-50: 253, 244, 255;
   --color-secondary-100: 250, 232, 255;
