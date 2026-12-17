@@ -130,8 +130,8 @@ With these considerations in mind, converting AVX2 code to NEON in Rust can be a
 
 ## Further Reading
 
-- [std::arch::arm::neon Rust Documentation](https://doc.rust-lang.org/std/arch/arm/neon/index.html)
+- [std::arch Rust Documentation (arm and aarch64 intrinsics)](https://doc.rust-lang.org/std/arch/)
 - [ARM Neon Intrinsics Reference](https://developer.arm.com/architectures/instruction-sets/simd-isas/neon/intrinsics)
 - [Performance Optimization Guide for NEON](https://developer.arm.com/documentation/den0018/a/Optimization-Guide-for-NEON)
-- [Rust SIMD Tutorial: Part 1](https://rustsimd.github.io/book/part1.html)
-- [Rust SIMD Tutorial: Part 2](https://rustsimd.github.io/book/part2.html)
+- [Portable SIMD: Beginner's Guide (rust-lang/rust)](https://github.com/rust-lang/rust/blob/main/library/portable-simd/beginners-guide.md)
+- [Writing SIMD code on Arm using Rust (Arm Learning Paths)](https://learn.arm.com/learning-paths/cross-platform/simd-on-rust/intro-to-rust)

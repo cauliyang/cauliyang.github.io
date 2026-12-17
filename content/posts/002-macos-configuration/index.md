@@ -146,7 +146,7 @@ brew install tree
 
 [cheat.sh] is a community-maintained cheat sheet service for programming languages and command-line tools, reachable from any terminal with `curl cheat.sh/<command>`. It is the fastest way I know to look up a forgotten flag.
 
-{{< figure src="http://cheat.sh/files/big-logo-v2-fixed.png" alt="cheat.sh logo" numbered="true" width="500" >}}
+{{< figure src="https://web.archive.org/web/2024id_/http://cheat.sh/files/big-logo-v2-fixed.png" alt="cheat.sh logo" numbered="true" width="500" >}}
 
 ### dust
 
@@ -156,7 +156,7 @@ brew install tree
 brew install dust
 ```
 
-{{< figure src="https://raw.githubusercontent.com/bootandy/dust/master/media/snap.png" alt="dust output showing disk usage as a size-sorted tree" numbered="true" width="500" >}}
+{{< figure src="https://raw.githubusercontent.com/bootandy/dust/master/media/demo.gif" alt="dust output showing disk usage as a size-sorted tree" numbered="true" width="500" >}}
 
 ### hyperfine
 
