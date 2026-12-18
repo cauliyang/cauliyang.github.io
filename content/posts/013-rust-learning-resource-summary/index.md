@@ -96,10 +96,6 @@ Why not to try it!
 
 <!-- links -->
 
-[rust]:
-[c++]:
-[python]:
-[the rust rfc book]: https://course.rs/about-book.html [the rust rfc book]: https://course.rs/about-book.html
 [rust cookbook]: https://rust-lang-nursery.github.io/rust-cookbook/concurrency/parallel.html
 [lib.rs]: https://lib.rs/
 [https://github.com/rust-lang/rust-clippy]: https://github.com/rust-lang/rust-clippy
@@ -110,11 +106,10 @@ Why not to try it!
 [std - rust]: https://doc.rust-lang.org/std/
 [an unfortunate experience with rust]: https://blog.polybdenum.com/2022/06/25/an-unfortunate-experience-with-rust.html
 [making a rust create compile faster]: https://www.youtube.com/watch?v=pmiqrm5oonw&ab_channel=jongjengset
-[rusty book]: https://rusty.rs/algos/randomness.html
 [exercism]: https://exercism.org/tracks/rust/exercises/hello-world/edit
 [advent of code]: https://adventofcode.com/2018
 [github - burntsushi/advent-of-code: rust solutions to aoc 2018]: https://github.com/burntsushi/advent-of-code
-[rust by practice]: https://practice.rs/elegant-code-base.html
+[rust by practice]: https://practice.rs/
 [more than you've ever wanted to know about errors in rust]: https://www.shuttle.rs/blog/2022/06/30/error-handling
 [rust by example]: https://www.cs.brandeis.edu/~cs146a/rust/rustbyexample-02-21-2015/simd.html
 [rust simd performance guide]: https://rust-lang.github.io/packed_simd/perf-guide/introduction.html
@@ -126,5 +121,5 @@ Why not to try it!
 [rust iterator cheat sheet]: https://danielkeep.github.io/itercheat_baked.html
 [basics - rust cheat sheet]: https://upsuper.github.io/rust-cheatsheet/
 [tour of rust - let's go on an adventure!]: https://tourofrust.com/chapter_8_en.html
-[easy rust]: https://dhghomon.github.io/easy_rust/chapter_3.html
+[easy rust]: https://dhghomon.github.io/easy_rust/
 [the rust rfc book]: https://rust-lang.github.io/rfcs/2005-match-ergonomics.html

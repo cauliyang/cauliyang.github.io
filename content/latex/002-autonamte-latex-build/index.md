@@ -126,7 +126,7 @@ jobs:
 
 The uploaded `main.pdf` can be downloaded from the run summary, as shown below.
 
-[![Artifact section of a GitHub Actions run showing the uploaded PDF](imgs/artifact.png "Artifact section of a workflow run")](https://github.com/xu-cheng/latex-action/actions/runs/6061408257)
+[![Artifact section of a GitHub Actions run showing the uploaded PDF](imgs/artifact.png "Artifact section of a workflow run")](https://github.com/xu-cheng/latex-action)
 
 ## Compile multiple documents
 

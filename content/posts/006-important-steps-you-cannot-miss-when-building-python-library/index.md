@@ -97,7 +97,7 @@ A linter is essentially a program that inspects and provides feedback on your co
 - [Pylint]
 - [Flake8]
 
-I now use _Flake8_ to lint my code. Interestingly, there is [rank about linter]. But I do not know if it is convinced or not.
+I now use _Flake8_ to lint my code.
 If you choose _Flake8_, you can use extensions to empower your linter. [This repo] contains a list of awesome extensions for _Flake8_.
 
 Here is a list of extensions I use:
@@ -161,7 +161,7 @@ This section contains some other useful information about how to build a profess
 [sphinx]: https://www.sphinx-doc.org/en/master/
 [restructuredtext]: https://docutils.sourceforge.io/rst.html
 [great blog]: https://realpython.com/documenting-python-code/
-[sphinx and rst syntax guide (0.9.3)]: https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
+[sphinx and rst syntax guide (0.9.3)]: https://www.sphinx-doc.org/en/stable/
 [restructuredtext markup specification]: https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html
 [sphinx themes gallery]: https://sphinx-themes.org/#themes
 [myst]: https://myst-parser.readthedocs.io/en/latest/
@@ -174,7 +174,6 @@ This section contains some other useful information about how to build a profess
 [pydantic]: https://pydantic-docs.helpmanual.io/
 [pylint]: https://www.pylint.org/
 [flake8]: https://flake8.readthedocs.io/en/latest/
-[rank about linter]: https://www.slant.co/topics/2692/~best-python-code-linters
 [this repo]: https://github.com/DmytroLitvinov/awesome-flake8-extensions
 [a tutorial]: https://packaging.python.org/en/latest/tutorials/packaging-projects/#creating-the-package-files
 [poetry]: https://python-poetry.org/

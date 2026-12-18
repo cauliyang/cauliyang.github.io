@@ -317,7 +317,7 @@ Everything else I install on a new Mac, with a one-line note on why. Many of the
 [default folder x]: https://www.stclairsoft.com/DefaultFolderX/
 [docker]: https://www.docker.com/?utm_source=google&utm_medium=cpc&utm_campaign=dockerhomepage&utm_content=namer&utm_term=dockerhomepage&utm_budget=growth&gclid=Cj0KCQiAy4eNBhCaARIsAFDVtI1yYmAI5cysoIDN2Vbhs5tplap41qP5MKKybSNbg9nTCA8oPe2yeXAaAofgEALw_wcB
 [dust]: https://github.com/bootandy/dust
-[ferdi]: https://getferdi.com/
+[ferdi]: https://www.ferdium.org/
 [fish]: https://fishshell.com/
 [git]: https://git-scm.com/
 [google drive]: https://www.google.com/drive/
@@ -339,7 +339,7 @@ Everything else I install on a new Mac, with a one-line note on why. Many of the
 [office]: https://www.office.com/
 [one switch]: https://fireball.studio/oneswitch
 [pdf expert]: https://pdfexpert.com/?utm_source=google&utm_medium=cpc&utm_campaign=brand-hp&utm_google-campaign=brand-hp&utm_content=264692671625&utm_term=pdf%20expert&gclid=Cj0KCQiAy4eNBhCaARIsAFDVtI2Mb-84Xo5XJBQWkPHxGL-G11BnR8iF65B4kGDm2huhRRUa0wJy5VMaAjoREALw_wcB
-[picgo]: https://picgo.github.io/PicGo-Doc/en/guide/
+[picgo]: https://picgo.github.io/PicGo-Doc/
 [pycharm]: https://www.jetbrains.com/pycharm/
 [rectangle]: https://rectangleapp.com/
 [reeder 5]: https://reederapp.com/

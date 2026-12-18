@@ -8,7 +8,6 @@ tags:
 date: 2023-02-01
 featured: false
 draft: true
-image: "https://www.lunarvim.org/img/lunarvim_preview.png"
 ---
 
 ## What is LunarVim

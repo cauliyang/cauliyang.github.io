@@ -29,7 +29,7 @@ There are two ways to install the dependencies.
 
    - Aliyun: https://mirrors.aliyun.com/pypi/simple/
    - USTC: https://pypi.mirrors.ustc.edu.cn/simple/
-   - Douban: http://pypi.douban.com/simple/
+   - Tencent: https://mirrors.cloud.tencent.com/pypi/simple/
    - Tsinghua: https://pypi.tuna.tsinghua.edu.cn/simple/
    - USTC (HTTP): http://pypi.mirrors.ustc.edu.cn/simple/
 

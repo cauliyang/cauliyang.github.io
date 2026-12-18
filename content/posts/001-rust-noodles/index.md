@@ -439,7 +439,7 @@ The sample code for this post lives in the repository below.
 [rust-htslib]: https://github.com/rust-bio/rust-htslib
 [sam format]: https://samtools.github.io/hts-specs/SAMv1.pdf
 [issue]: https://github.com/zaeleus/noodles/issues/111
-[hyperfine]: https://crates.io/crates/hyperfine
+[hyperfine]: https://github.com/sharkdp/hyperfine
 [anyhow]: https://docs.rs/anyhow/latest/anyhow/
 [repository]: https://github.com/cauliyang/noodles_blog
 

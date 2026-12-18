@@ -75,20 +75,12 @@ draft: true
 - [metrics/shared.md]
 - [beautify-github-profile]
 
-## **6. Python modules for Data Science**
+## **6. Type Annotator**
 
-- [7 Cool Python Packages Kagglers]
-
-## **7. Code Example**
-
-- [Python Examples of pandas.HDFStore]
-
-## **8. Type Annotator**
-
-- [https://github.com/instagram/MonkeyType]
+- [MonkeyType](https://github.com/instagram/MonkeyType)
 - [pytype - 🦆✔]
 
-## **9. Type Checker**
+## **7. Type Checker**
 
 - [Mypy]
 - [Returns]
@@ -97,77 +89,77 @@ draft: true
 - [Pyre]
 - [Pydantic]
 
-## **10. Flake8 extension**
+## **8. Flake8 extension**
 
 - [awesome-flake8-extensions]
 
-### 10.1 Linter
+### 8.1 Linter
 
 - [Super-linter]
 - [LGTM - Code Analysis Platform to Find and Prevent Vulnerabilities]
 
-## **11. Package**
+## **9. Package**
 
 - [Official Document for packaging]
 - [pypi classifiers list]
 
-## **12. Test**
+## **10. Test**
 
 - [Pytest: helps you write better programs - pytest documentation]
 - [For pandas]
 
-## **13. CLI**
+## **11. CLI**
 
 - [Click-contrib]
 - [Features]
 
-## **14. Better Exception**
+## **12. Better Exception**
 
 - [PrettyErrors]
 
-## **15. Profiling**
+## **13. Profiling**
 
 - [Scalene]
 - [Line_profiler]
 - [Memray]
 
-## **16. CodeBase**
+## **14. CodeBase**
 
 - [Sourcegraph]
 
-## **17. Code Metrics**
+## **15. Code Metrics**
 
 - [Radon]
 
-## **18. Github Issue and Pull request Template**
+## **16. Github Issue and Pull request Template**
 
 - [Awesome-github-templates]
 - [Issue and Pull Request templates]
 - [Configuring issue templates for your repository]
 
-## **19. Classifier for setup**
+## **17. Classifier for setup**
 
 - [pypi classifiers list]
 
-## **20. Version Number**
+## **18. Version Number**
 
 - [Semantic Versioning 2.0.0]
 - [Calendar Versioning]
 
-## **21 Good articles**
+## **19 Good articles**
 
 - [Take Your Github Repository To The Next Level 🚀️]
 - [Top 10 uncommon DevOps tools you should know]
 
-## **22. Excellent Lib**
+## **20. Excellent Lib**
 
-### 22.1 Parallel
+### 20.1 Parallel
 
 - [Loky]
 - [Joblib]
 - [Cloudpickle]
 
-## **23. Excellent Website**
+## **21. Excellent Website**
 
 - [IssueHunt - A bounty platform for open source projects]
 - [namae - name new project]
@@ -176,47 +168,46 @@ draft: true
 - [Xpath cheatsheet]
 - [A Practical Guide to Setuptools and Pyproject.toml]
 
-### 23.2 Download Test Example
+### 21.2 Download Test Example
 
 - [W3 dummpy]
 - [Download & Generate Test Files]
 - [Sample .pdf download | File Examples Download]
 
-### 23.3 Newest Tool
+### 21.3 Newest Tool
 
 - [Mypyc]
 - [Gradio]
 - [Pyscript.net]
 - [Cibuildwheel]
 
-### 23.3 Find Interesting
+### 21.4 Find Interesting
 
 - [SaaSHub - Software Alternatives And Reviews]
 - [LibHunt - Trending open-source projects and their alternatives]
 - [GitHunt - Trending Github Repositories]
 
-## **24. Dependencies Management**
+## **22. Dependencies Management**
 
 - [pip-tools]
 
-## **25. Excellent Collections**
+## **23. Excellent Collections**
 
 - [Best-of]
 
-## **26. Excellent Blogs**
+## **24. Excellent Blogs**
 
 - [Useful Python decorators for Data Scientists]
 - [Python Timer Functions: Three Ways to Monitor Your Code]
 - [Python 3.11 Preview: Task and Exception Groups - Real Python]
 - [How to Publish an Open-Source Python Package to PyPI - Real Python]
 
-## **27. License Info**
+## **25. License Info**
 
 - [Software Licenses in Plain English]
 
 <!-- links -->
 
-[7 cool python packages kagglers]: https://towardsdatascience.com/7-cool-python-packages-kagglers-are-using-without-telling-you-e83298781cf4
 [a practical guide to setuptools and pyproject.toml]: https://godatadriven.com/blog/a-practical-guide-to-setuptools-and-pyproject-toml/
 [amazing-github-template]: https://github.com/dec0dOS/amazing-github-template#readme
 [analytics for github - trackgit]: https://trackgit.com/
@@ -254,7 +245,7 @@ draft: true
 [https://github.com/instagram/monkeytype]: https://github.com/instagram/MonkeyType
 [issue and pull request templates]: https://github.blog/2016-02-17-issue-and-pull-request-templates/
 [issuehunt - a bounty platform for open source projects]: https://issuehunt.io/
-[joblib]: https://joblib.readthedocs.io/en/latest/parallel.html#parallel
+[joblib]: https://joblib.readthedocs.io/en/stable/
 [jupyter notebook diff and merge]: https://github.com/jupyter/nbdime/blob/master/docs/source/index.rst
 [lgtm - code analysis platform to find and prevent vulnerabilities]: https://lgtm.com/#explore
 [libhunt - trending open-source projects and their alternatives]: https://www.libhunt.com/
@@ -279,8 +270,7 @@ draft: true
 [pyscript.net]: https://pyscript.net/
 [pytest: helps you write better programs - pytest documentation]: https://docs.pytest.org/en/6.2.x/
 [python 3.11 preview: task and exception groups - real python]: https://realpython.com/python311-exception-groups/
-[python docstring]: https://thomas-cokelaer.info/tutorials/sphinx/docstring_python.html
-[python examples of pandas.hdfstore]: https://www.programcreek.com/python/example/101333/pandas.HDFStore
+[python docstring]: https://realpython.com/how-to-write-python-docstrings/
 [python timer functions: three ways to monitor your code]: https://realpython.com/python-timer/
 [pytype - 🦆✔]: https://google.github.io/pytype/
 [radon]: https://github.com/rubik/radon
@@ -295,8 +285,8 @@ draft: true
 [simple icons]: https://simpleicons.org/
 [software licenses in plain english]: https://tldrlegal.com/
 [sourcegraph]: https://sourcegraph.com/search
-[sphinx and rst syntax]: https://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
-[sphinx and rst syntax guide (0.9.3)]: https://thomas-cokelaer.info/tutorials/sphinx/_modules/template.html#MainClass1.function1
+[sphinx and rst syntax]: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+[sphinx and rst syntax guide (0.9.3)]: https://www.sphinx-doc.org/en/stable/
 [sphinx themes gallery]: https://sphinx-themes.org/#themes
 [star-history]: https://github.com/bytebase/star-history
 [super-linter]: https://github.com/github/super-linter
