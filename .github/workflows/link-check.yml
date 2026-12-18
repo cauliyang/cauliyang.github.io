@@ -31,6 +31,8 @@ jobs:
         run: |
           set -uo pipefail
           fail=0
+          # hosts verified alive from other networks but unreachable from GitHub runners
+          warn_hosts='en\.cau\.edu\.cn'
           urls=$(grep -rhoIE 'https?://[^"`) >]+' content/ | grep -v localhost | sed 's/[]>,;:)]*$//' | sort -u)
           for u in $urls; do
             code=$(curl -sS -o /dev/null -L --max-time 20 -w '%{http_code}' -A "Mozilla/5.0 (compatible; link-check)" "$u" 2>/dev/null || true)
@@ -38,6 +40,12 @@ jobs:
             case "$code" in
               2?? | 3??) ;;
               401 | 403 | 405 | 429 | 999) echo "WARN bot-blocked $code $u" ;;
+              000)
+                if echo "$u" | grep -qE "$warn_hosts"; then
+                  echo "WARN runner-unreachable $code $u"
+                else
+                  echo "FAIL $code $u"; fail=1
+                fi ;;
               *) echo "FAIL $code $u"; fail=1 ;;
             esac
           done
