@@ -31,7 +31,7 @@ jobs:
         run: |
           set -uo pipefail
           fail=0
-          urls=$(grep -rhoIE 'https?://[^"`) >]+' content/ | grep -v localhost | sed 's/[.,;:)\]>]*$//' | sort -u)
+          urls=$(grep -rhoIE 'https?://[^"`) >]+' content/ | grep -v localhost | sed 's/[]>,;:)]*$//' | sort -u)
           for u in $urls; do
             code=$(curl -sS -o /dev/null -L --max-time 20 -w '%{http_code}' -A "Mozilla/5.0 (compatible; link-check)" "$u" 2>/dev/null || true)
             [ -z "$code" ] && code=000
