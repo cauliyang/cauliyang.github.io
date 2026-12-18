@@ -11,9 +11,7 @@ date: 2023-03-04
 draft: true
 ---
 
-This blog post will explore the benefits of supporting Arm Neon technology for the Coitree algorithm.
-It will explain what Arm Neon is and how it works, and then discuss how incorporating Arm Neon support can significantly improve the performance of the Coitree algorithm.
-The blog post will provide examples and data to illustrate the increased speed and efficiency of the algorithm with Arm Neon support, and offer practical tips for implementing this technology in your own Coitree projects.
+Arm Neon support can significantly improve the performance of the Coitree algorithm. This post explains what Arm Neon is, how it works, and how adding Neon support speeds up Coitree, with examples and practical tips for your own Coitree projects.
 
 ## Interval Tree
 
@@ -53,7 +51,7 @@ Segment tree: This algorithm involves dividing intervals into smaller segments a
 This algorithm has a time complexity of O(log n) for both searching and construction.
 
 Each of these algorithms has its own advantages and disadvantages, depending on the specific application and dataset being analyzed.
-In general, interval tree implementations aim to balance search efficiency, construction time, and memory usage to provide an efficient and effective data structure for interval-based data analysis.
+In general, interval tree implementations aim to balance search efficiency, construction time, and memory usage to provide an effective data structure for interval-based data analysis.
 
 It is difficult to identify a single fastest implementation of interval trees, as the optimal implementation depends on the specific use case and data set being analyzed.
 However, there are several interval tree libraries and algorithms that are known for their efficiency and performance.
@@ -62,9 +60,8 @@ One example is the intervaltree Python library, which uses a modified version of
 This library also includes several advanced features such as lazy evaluation and batched operations, which further improve performance for certain use cases.
 
 Another example is the GenomicRanges R package, which uses a hybrid implementation of augmented binary search and sweep line algorithms to efficiently analyze genomic interval data. This package is widely used in bioinformatics for tasks such as identifying regions of the genome that are involved in specific biological processes.
-In general, the fastest implementation of interval trees will depend on factors such as the size and complexity of the data set, the specific application being used, and the hardware and software environment in which the analysis is being performed.
 
-## Simd
+## SIMD
 
 SIMD stands for Single Instruction Multiple Data, and it is a type of computer architecture that allows a single instruction to be performed on multiple pieces of data simultaneously.
 SIMD is used to accelerate operations that involve large sets of data, such as image processing, video encoding, and scientific simulations.
@@ -93,9 +90,7 @@ Identify the equivalent Neon instruction for the operation being performed.
 Check for any differences between the AVX2 and Neon instruction sets, such as register sizes or operand order.
 Modify the instruction code to use the Neon equivalent, making any necessary adjustments to register sizes or operand order.
 Test the modified code to ensure that it performs the desired operation correctly and efficiently.
-It is important to note that not all AVX2 instructions have a direct equivalent in the Neon instruction set, so some operations may need to be re-implemented using a different approach.
-Additionally, the performance characteristics of AVX2 and Neon may differ, so the converted code may need to be optimized for best performance on the specific hardware being used.
-Overall, transferring AVX2 instructions to Neon requires a thorough understanding of both instruction sets and careful attention to detail in the conversion process.
+Not all AVX2 instructions have a direct equivalent in the Neon instruction set, so some operations may need a different approach, and the two instruction sets' performance characteristics may differ enough to justify an optimization pass.
 
 # Converting AVX2 to NEON in Rust
 
@@ -122,11 +117,9 @@ Converting AVX2 code to NEON in Rust can have several benefits. First, it allows
 
 ## Conclusion
 
-Converting AVX2 code to NEON in Rust can be a challenging task, but it can provide significant benefits in terms of performance and portability.
-By identifying the SIMD instructions used in the code, replacing the AVX2 intrinsic functions with their NEON equivalents, and adjusting the code to work with the different register sizes of NEON, you can create code that runs efficiently on ARM-based platforms and consumes less power.
+Converting AVX2 code to NEON in Rust takes work, but it can pay off in performance and portability. Identify the SIMD instructions in the code, replace the AVX2 intrinsics with their NEON equivalents, and adjust for NEON's 128-bit registers, and the result runs efficiently on ARM-based platforms while consuming less power.
 
-Rust provides support for both AVX2 and NEON SIMD instructions, which makes the conversion process easier.
-With these considerations in mind, converting AVX2 code to NEON in Rust can be a valuable investment for developers looking to optimize their code for ARM-based platforms.
+Rust's support for both AVX2 and NEON makes this conversion process easier to carry out.
 
 ## Further Reading
 

@@ -16,10 +16,10 @@ Both target the same file formats, but they take different approaches.
 This post walks through noodles, compares it with [rust-htslib], and collects the pitfalls I ran into along the way.
 
 Noodles is a pure-Rust library built on the standard library's I/O and byte-manipulation tools for reading, writing, and manipulating genomic data files.
-It is fast, scalable, and highly modular, and it leans on Rust idioms such as iterators and closures, which makes it flexible across different use cases.
+It leans on Rust idioms such as iterators and closures, which makes it flexible across different use cases.
 
 [rust-htslib], on the other hand, is a high-level Rust interface to the HTSlib C library.
-It focuses on BAM and VCF files and offers a robust, battle-tested set of functions for those formats.
+It focuses on BAM and VCF files and offers a well-tested set of functions for those formats.
 
 {{< github repo="zaeleus/noodles" >}}
 
@@ -425,9 +425,9 @@ The index comes from `record.reference_sequence_id()`.
 ## Conclusion
 
 Noodles is much younger than rust-htslib, which has been around longer and is used in many projects.
-Noodles may therefore still contain undiscovered bugs, whereas rust-htslib has been tested extensively and has proven to be a reliable, high-performance option.
+Noodles may therefore still contain undiscovered bugs, whereas rust-htslib has years of production use behind it.
 
-Both are valuable libraries for working with genomic data in Rust, and each has its trade-offs.
+Each has its trade-offs.
 The right choice depends on the project: noodles, as a pure-Rust implementation, is the better option when flexibility and adaptability matter most.
 The sample code for this post lives in the repository below.
 

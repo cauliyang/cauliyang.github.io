@@ -11,20 +11,15 @@ draft: true
 
 ## 1. Introduction
 
-After you've learned more about Python, you might want to make something spectacular. But how do you go about doing it? Which part is the most crucial?
-Here, I'll show you how to build a Python library from the ground up, as well as share useful resources to help you improve the quality of your project.
-All of these resources will be mined as I learn how to write a better library on my own.
-I'm sharing it here in the hopes that everyone will find it soon.
-Keeping in mind that a good tool will make your project more appealing, allowing you to save a lot of time.
-If you have any other great recommendations, please share them in the comments.
-I look forward to hearing from you.
+Once you've learned Python, you might want to turn a script into something more ambitious: a real library. This post walks through building a Python library from the ground up, along with resources I've found useful for improving project quality.
+I'll keep mining these resources as I learn to write better libraries myself.
+A good tool makes your project more appealing and saves you a lot of time.
+If you have other recommendations, share them in the comments.
 
 ## 2. Think over the goal of your project?
 
-The first step is to consider why you want to create a Python library.
-What do you hope to accomplish? This question will assist you in answering the primary goal of your project.
-You are now ready to begin once you have developed a mature idea.
-Now, you should think about the following topics:
+The first step is to consider why you want to create a Python library and what you hope to accomplish.
+Once you have a clear idea, think about the following topics:
 
 - How to build a library
 - How to write a good codebase
@@ -37,22 +32,15 @@ The resources I will share are closely related to the above topics.
 
 ## 3. Git and GitHub
 
-I'm sure you've heard of [*GitHub*], which is the first tool you'll need to get started.
-_GitHub_ is a fantastic tool for sharing your project with the rest of the world and storing your code.
-You can also use it to share your thoughts with others.
-It's also a good idea to learn how to use _GitHub_.
-[Git] is a free and open source distributed version control system that can handle projects ranging from small to very large.
-In addition, learn how to share your project using _Git_ and _GitHub_.
-Another one to check out is [git-flow]. It will demonstrate ideas and techniques for managing your branches during development.
-Even if you are developing a project on your own, you should follow this strategy.
-_git-flow_ is more than just an idea; it's also a [tool].
-It also comes with [commands completion].
-Furthermore, writing a good commit message is essential. To learn more, visit the [blog].
+[*GitHub*] is the first tool you'll need. It stores your code and lets you share your project, and your thoughts, with the rest of the world.
+[Git] is the free, open source distributed version control system GitHub is built on, and it handles projects ranging from small to very large. It's worth learning to use both to share your project.
+Another one to check out is [git-flow], which lays out ideas and techniques for managing your branches during development. It's worth following even on a solo project. _git-flow_ is more than just an idea; it's also a [tool], and it comes with [commands completion].
+Writing a good commit message matters too. To learn more, visit the [blog].
 
 ## 4. Documentation
 
 The default document system for Python is [**Sphinx**] and [**reStructuredText (RST)**].
-_Sphinx_ is a tool that makes it simple to create intelligent and visually appealing documentation.
+_Sphinx_ is a tool that makes it simple to create clean, well-structured documentation.
 _RST_ is an easy-to-read plaintext markup syntax and parser system that is what you see is what you get.
 I recommend a [great blog](https://realpython.com/documenting-python-code) from [_Real Python_], a cool website with a lot of great tutorials.
 
@@ -128,10 +116,8 @@ Here is a list of extensions I use:
 
 ## 8. Package
 
-_Python_ provides [a tutorial] about how to build and public package.
-However, I like to use [poetry] as a tool to build and public package.
-Also, _poetry_ is good tool to manage your dependencies, and _poetry_ is a project manage tool. It helps me save lots of time and effort.
-Other interesting tools and resources are included Part 2 is coming soon.
+_Python_ provides [a tutorial] on building and publishing a package, but I prefer [poetry]. It builds and publishes packages, manages dependencies, and handles project management in one tool, saving me a lot of time and effort.
+More tools and resources are coming in part 2.
 
 ## 9. Miscellaneous
 

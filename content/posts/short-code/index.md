@@ -115,7 +115,7 @@ Open external links
 
 ## Carousel
 
-`carousel` is used to showcase multiple images in an interactive and visually appealing way. This allows a user to slide through multiple images while only taking up the vertical space of a single one. All images are displayed using the full width of the parent component and using one of the predefined aspect ratios of `16:9`, `21:9` or `32:9`.
+`carousel` lets you slide through multiple images while only taking up the vertical space of a single one. All images are displayed using the full width of the parent component and using one of the predefined aspect ratios of `16:9`, `21:9` or `32:9`.
 
 <!-- prettier-ignore-start -->
 | Parameter     | Description                                                                                                       |
@@ -218,7 +218,7 @@ Blowfish also supports automatic conversion of images included using standard Ma
 
 ## Gallery
 
-`gallery` allows you to showcase multiple images at once, in a responsive manner with more varied and interesting layouts.
+`gallery` shows multiple images at once in a responsive grid, with more varied layouts than a single row.
 
 In order to add images to the gallery, use `img` tags for each image and add `class="grid-wXX"` in order for the gallery to be able to identify the column width for each image. The widths available by default start at 10% and go all the way to 100% in 5% increments. For example, to set the width to 65%, set the class to `grid-w65`. Additionally, widths for 33% and 66% are also available in order to build galleries with 3 cols. You can also leverage tailwind's responsive indicators to have a responsive grid.
 
@@ -393,7 +393,7 @@ B-->C[Profit]
 
 ## Swatches
 
-`swatches` outputs a set of up to three different colors to showcase color elements like a color palette.
+`swatches` outputs a set of up to three different colors to display as a color palette.
 This shortcode takes the `HEX` codes of each color and creates the visual elements for each.
 
 ```md
@@ -487,7 +487,7 @@ With other shortcodes
 
 ## TypeIt
 
-[TypeIt](https://www.typeitjs.com) is the most versatile JavaScript tool for creating typewriter effects on the planet.
+[TypeIt](https://www.typeitjs.com) is a JavaScript library for creating typewriter effects.
 With a straightforward configuration, it allows you to type single or multiple strings that break lines, delete & replace each other, and it even handles strings that contain complex HTML.
 
 Blowfish implements a sub-set of TypeIt features using a `shortcode`.

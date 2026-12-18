@@ -14,7 +14,7 @@ The compositor is [niri](https://github.com/YaLTeR/niri), a scrollable tiling Wa
 
 Terminals come up from `Mod+T` / `Mod+Return` as [kitty](https://sw.kovidgoyal.net/kitty/), themed by DankMaterialShell below. Inside kitty, [zellij](https://zellij.dev) does the window juggling: one named session per project or worktree — `zellij a mstagent-feat` to jump into the agent's tree — with layouts and plugins under `~/.config/zellij`. Sessions survive a closed terminal, so a crashed kitty window costs me nothing but a reattach.
 
-The split matters: niri owns spatial memory (where things are on screen), zellij owns stateful work (what is running per project). Neither tool is asked to do the other's job.
+niri owns spatial memory (where things are on screen), zellij owns stateful work (what is running per project).
 
 ## Speaking instead of typing: voxtype
 
@@ -28,7 +28,7 @@ It runs as a systemd user service with a GTK on-screen display (`voxtype-osd-gtk
 
 ## Editing and navigation inside the terminal
 
-Everything inside the terminal stays keyboard-first: [Neovim](https://neovim.io) for text, [lazygit](https://github.com/jesseduffield/lazygit) for git, [yazi](https://github.com/sxyazi/yazi) for files. The surrounding CLI suite is the modern replacement for the old defaults — `bat` for previews, `glow` for markdown, `eza` for listings, `rg` for search, `fd` for file finding, `fzf` for fuzzy picking, `btop` for monitoring. The fish abbreviations above wire these into muscle memory, so the tooling never fights the reflexes.
+Everything inside the terminal stays keyboard-first: [Neovim](https://neovim.io) for text, [lazygit](https://github.com/jesseduffield/lazygit) for git, [yazi](https://github.com/sxyazi/yazi) for files. The surrounding CLI suite is the modern replacement for the old defaults — `bat` for previews, `glow` for markdown, `eza` for listings, `rg` for search, `fd` for file finding, `fzf` for fuzzy picking, `btop` for monitoring. The fish abbreviations above wire these into muscle memory.
 
 ## Shell and look: fish + DankMaterialShell
 
@@ -47,8 +47,6 @@ Two agent harnesses sit on top of all this. **omp** is the terminal harness I us
 The remote half is a script, `quest-llm`, on my PATH: it starts a Slurm job on the quest cluster (2× A100), brings up a [vLLM](https://github.com/vllm-project/vllm) server serving Qwen3.8-27B, opens an SSH tunnel, and waits. `quest-llm launch --omp` then opens omp pointed at the remote model; `status`, `webui` (Open WebUI on `:3000`), and `terminal` (an agent shell on `:8010`) cover the rest. Local machine for editing and supervising, GPU box for inference-heavy runs, one command between them.
 
 ## Cheat sheet
-
-The whole stack fits in two tables.
 
 | Layer | Tool | Config |
 |---|---|---|

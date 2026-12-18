@@ -27,7 +27,7 @@ Community contributions have made many popular models runnable through [llama.cp
 While C++ and [llama.cpp] offer substantial benefits, Rust has its own niche, particularly WebAssembly and web or GUI applications[^1].
 Several young but fast-moving deep learning frameworks, such as [dfdx], [burn], and [candle], are written purely in Rust and support multiple accelerated backends across platforms.
 
-In short, once training is done, deployment can be handled by either llama.cpp or a Rust-based solution, which makes large models accessible on a wide range of devices.
+Once training is done, deployment can be handled by either llama.cpp or a Rust-based solution, which makes large models accessible on a wide range of devices.
 My own setup is a MacBook Pro with an M1 chip plus a remote High-Performance Computing (HPC) cluster for CUDA.
 The figure below shows the HPC setup.
 
