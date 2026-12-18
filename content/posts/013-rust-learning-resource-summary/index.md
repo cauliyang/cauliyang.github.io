@@ -111,7 +111,7 @@ Why not to try it!
 [github - burntsushi/advent-of-code: rust solutions to aoc 2018]: https://github.com/burntsushi/advent-of-code
 [rust by practice]: https://practice.rs/
 [more than you've ever wanted to know about errors in rust]: https://www.shuttle.rs/blog/2022/06/30/error-handling
-[rust by example]: https://www.cs.brandeis.edu/~cs146a/rust/rustbyexample-02-21-2015/simd.html
+[rust by example]: https://doc.rust-lang.org/stable/rust-by-example/
 [rust simd performance guide]: https://rust-lang.github.io/packed_simd/perf-guide/introduction.html
 [the rust performance book]: https://nnethercote.github.io/perf-book/benchmarking.html
 [creating an iterator in rust]: https://aloso.github.io/2021/03/09/creating-an-iterator

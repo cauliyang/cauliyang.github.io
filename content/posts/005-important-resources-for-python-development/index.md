@@ -270,7 +270,7 @@ draft: true
 [pyscript.net]: https://pyscript.net/
 [pytest: helps you write better programs - pytest documentation]: https://docs.pytest.org/en/6.2.x/
 [python 3.11 preview: task and exception groups - real python]: https://realpython.com/python311-exception-groups/
-[python docstring]: https://realpython.com/how-to-write-python-docstrings/
+[python docstring]: https://google.github.io/styleguide/pyguide.html
 [python timer functions: three ways to monitor your code]: https://realpython.com/python-timer/
 [pytype - 🦆✔]: https://google.github.io/pytype/
 [radon]: https://github.com/rubik/radon
