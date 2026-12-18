@@ -1,0 +1,63 @@
+# Weekly link and internal-path check for the published content.
+# Fails the run on dead external URLs (bot-blocked 401/403/429/999 are warnings)
+# and on internal links whose target is missing from the built site.
+
+name: Link check
+
+on:
+  schedule:
+    - cron: "30 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8 # v6.0.1
+        with:
+          submodules: true
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@75d2e84710de30f6ff7268e08f310b60ef14033f # v3.0.0
+        with:
+          hugo-version: "0.172.3"
+          extended: true
+
+      - name: Build site
+        run: hugo --buildDrafts --destination /tmp/public
+
+      - name: Check external URLs
+        run: |
+          set -uo pipefail
+          fail=0
+          urls=$(grep -rhoIE 'https?://[^"`) >]+' content/ | grep -v localhost | sed 's/[.,;:)\]>]*$//' | sort -u)
+          for u in $urls; do
+            code=$(curl -sS -o /dev/null -L --max-time 20 -w '%{http_code}' -A "Mozilla/5.0 (compatible; link-check)" "$u" 2>/dev/null || true)
+            [ -z "$code" ] && code=000
+            case "$code" in
+              2?? | 3??) ;;
+              401 | 403 | 405 | 429 | 999) echo "WARN bot-blocked $code $u" ;;
+              *) echo "FAIL $code $u"; fail=1 ;;
+            esac
+          done
+          exit $fail
+
+      - name: Check internal paths
+        run: |
+          set -uo pipefail
+          fail=0
+          while read -r p; do
+            [ -z "$p" ] && continue
+            p="${p%%#*}"
+            [ -z "$p" ] && continue
+            case "$p" in
+              /*) ;;
+              *) continue ;;
+            esac
+            if [ ! -e "/tmp/public${p}index.html" ] && [ ! -e "/tmp/public${p}" ]; then
+              echo "FAIL missing internal path $p"
+              fail=1
+            fi
+          done < <(grep -rhoIE '\]\(/[A-Za-z0-9/_.#-]+' content/ | sed 's/^](//' | sort -u)
+          exit $fail
