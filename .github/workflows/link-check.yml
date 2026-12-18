@@ -35,7 +35,7 @@ jobs:
           warn_hosts='en\.cau\.edu\.cn|pepy\.tech'
           urls=$(grep -rhoIE 'https?://[^"`) >]+' content/ | grep -v localhost | sed 's/[]>,;:)]*$//' | sort -u)
           for u in $urls; do
-            code=$(curl -sS -o /dev/null -L --max-time 20 -w '%{http_code}' -A "Mozilla/5.0 (compatible; link-check)" "$u" 2>/dev/null || true)
+            code=$(curl -sS -o /dev/null -L --max-time 20 --connect-timeout 10 --retry 2 --retry-connrefused --retry-all-errors -w '%{http_code}' -A "Mozilla/5.0 (compatible; link-check)" "$u" 2>/dev/null || true)
             [ -z "$code" ] && code=000
             case "$code" in
               2?? | 3??) ;;
